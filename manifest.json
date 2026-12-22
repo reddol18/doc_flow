@@ -2,6 +2,16 @@
  "tool": "moni-proof",
  "format": 1,
  "about": "digest = SHA-256(salt bytes + UTF-8 text of the evidence). Salts and texts are private. Self-published, not a third-party certification.",
+ "repository": {
+  "description": "스캔 공문서를 문서별로 나누고 색인을 뽑아 검색하는 docflow 소개 (소스 비공개)",
+  "topics": [
+   "paddleocr",
+   "langgraph",
+   "qdrant",
+   "fastapi",
+   "nextjs"
+  ]
+ },
  "evidence": [
   {
    "id": "issue #13",
@@ -257,7 +267,7 @@
   }
  ],
  "files": {
-  "README.md": "f0ad73f077be4808a9c8604b75dc407d7d4312d899fb4f78198099a9edcf04fd",
+  "README.md": "79880999991004e239c13b5b256a9b32d43670bc913ff1eeb80fbbd1bf85b144",
   "cards/01.md": "fffd0eb6f881afa5a3d9ac5e232b6141aea0b36d7a1c1b3a1bb9a834bfe0efa3",
   "cards/02.md": "339d29eb74f1dcb9ba34df392c9fa0fbf0f9e1bebaab86fdca2ba7d082b3f5c1",
   "cards/03.md": "abcc1543de45bfe50b51bb1df24cc10581794dc96d2069c4454ca46e65354873",
@@ -266,10 +276,36 @@
   "cards/06.md": "e17e087672d18861437f4df48a0ad86273780a5498d4fe624567883f5dd6ef3e",
   "cards/07.md": "f9654edcc4b3cefea7d0667c1eeeb3afc8945f6368d5f5148246ab8102ea4636",
   "cards/08.md": "481716f3f8a0c8204681c1690f80af9f4be907c18ad699de02f5c15e69ae9298",
+  "docs/audit-log.md": "9648f77da080965356d043f0c5b103562fd59e889b7e61707b456de258d813b0",
+  "docs/delivery.md": "49b442a88b3b3f4762d0d96e73657e70a04df8170b5443791f159c5e2a6ef1d8",
+  "docs/document-kinds.md": "a120aa52a3e4672ed0a6eb71d0a15d3f5a00544f66511f817eb52cfafc074b0e",
+  "docs/error-list.md": "30a59dbdd553335e4cf006c66fe57f006aabfc975d500b5d243480324585875f",
+  "docs/index-schema.md": "6d332646c39d083cbdf6cc33b267056204317bb61b6886df6dc0101e6d39fffe",
+  "docs/llm-input-boundary.md": "0f1f12f4b6a891d2345635d84b33a0cee920c8841581a2131e15efb2d8e3b9ee",
+  "docs/load-simulation.md": "463842ec74e5c8938ec7bfb1e3d19fdbefe86237ed89f24fd19113856c05f5ca",
+  "docs/review-steps.md": "ddc68e8feb46dd809e20e2b7e00606cce2780282c972146f604ad654b1f8f952",
+  "graphics/fact-1-dark.svg": "5c892fdc4f9446cccf3be8bc83cc7091936a89cb97eaae78c1c5a75372c0160d",
+  "graphics/fact-1-light.svg": "1c808b4680f552faff0c7a66464b202313ec0be3fb4b60d5c2d48065161a3142",
+  "graphics/fact-2-dark.svg": "8428089de9f564637ff1723d749e5fb2d7015e591494e399ebe932f13a57d3d5",
+  "graphics/fact-2-light.svg": "16acf6b6dca03ad229e38691a574deaf49a7d36de51bea6e07034d67f09c77ff",
+  "graphics/fact-3-dark.svg": "f4824a9aac7b9ed2e3c47025875950fab0554afa2dace5d6938ed445cab8049e",
+  "graphics/fact-3-light.svg": "900c410940636de9278064ee361327fb851203c4fb8da7622651978ae32e72a1",
+  "graphics/fact-4-dark.svg": "8dfe6ebb8a4be86d9bc4ac7057075720f18f6b97c8696dcc982818c114f439e5",
+  "graphics/fact-4-light.svg": "3e4fdb637a259cc1a36e3fb42cd1763e29d542e07f8181b95a5cb6f211cd7c20",
+  "graphics/fact-5-dark.svg": "6535590e54068fa3433cd2d7398384caf982c4c58f40a389803ad366b85fabda",
+  "graphics/fact-5-light.svg": "7f83ecf8a209779daeec8606c083b8d291b98ecb429efaf997886ba5c7f4b0bb",
+  "graphics/header-dark.svg": "fe2704899547f36a3b40f1e3ce719ec566a915e1bc728151c3f65fa8e7212d7d",
+  "graphics/header-light.svg": "33abe971f1d772c610a266d475ed5739dcefbb01ccb867fe51f8f21d4cb6c9f0",
+  "graphics/highlight-1-dark.svg": "c149e667535c8ab8e9394a41ee5e31f05b17cac0621d12bbd62ac58f1524f0d0",
+  "graphics/highlight-1-light.svg": "eb3d4dc756a2e1e1d971d4da51b9b59ebe97dd54ac314de794c0384cfe84ccb3",
+  "graphics/highlight-2-dark.svg": "21fde8138c803f01e3597019ea4c92936aa088b3a669ab41c26bf1d8e0ac5328",
+  "graphics/highlight-2-light.svg": "fd865a7fea0198e2194ee8848ff16496f01d4921a00b5233881bbfa4b1709886",
+  "graphics/highlight-3-dark.svg": "47ff5cd0624afb094e2d73ff2f1c2d251be0411af28b715b15b8d52c527a5e8e",
+  "graphics/highlight-3-light.svg": "555db410fbe5851f8e6a56265e7e9e749b0d0bd315772ce7dbc501ea59dcb42e",
   "images/01-dashboard.png": "703c6334fe2910a0af702ed3722e362ba106b2062473c14b89bc86dba95cdfbc",
-  "images/02-progress.png": "5c0bc9925271e2905df484d56289577d3e3066deb3c5a6c2b6d88555ba48e401",
-  "images/03-review.png": "640406447e2cd5dc9afb726aebfb06ef95b99cef487d90640fd86e595e96bb33",
-  "images/04-search.png": "f5340c212edcf37b93fb478af10cae826337b010ffe2f70cbae64b889b58022c",
+  "images/02-search.png": "f5340c212edcf37b93fb478af10cae826337b010ffe2f70cbae64b889b58022c",
+  "images/03-progress.png": "5c0bc9925271e2905df484d56289577d3e3066deb3c5a6c2b6d88555ba48e401",
+  "images/04-review.png": "640406447e2cd5dc9afb726aebfb06ef95b99cef487d90640fd86e595e96bb33",
   "images/05-load-a-mac.gif": "8e10333ff45244e8b0029817bd51116c61561d1280d490189b040c20f23d838d",
   "images/06-load-b-cloud.gif": "a970237cee9b3ad4ce92bcfaf0eee0c71637495da9c35227916ed729f6763ae4"
  }

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="298" viewBox="0 0 264 298" font-family="-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="263" height="297" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="20" y="34" font-size="12.5" font-weight="600" fill="#2f5d8a">제안 · 2026-11-18</text>
+<text x="20" y="62" font-size="17" font-weight="600" fill="#1f2328">외부 모델 시험에 쓸 문서를</text>
+<text x="20" y="86" font-size="17" font-weight="600" fill="#1f2328">직접 만들기로 함</text>
+<text x="20" y="116" font-size="14" fill="#1f2328">외부 GPU 시험에 쓸 문서를 직접</text>
+<text x="20" y="137" font-size="14" fill="#1f2328">만들자고 제안했다. 생성기는</text>
+<text x="20" y="158" font-size="14" fill="#1f2328">Claude가 만들었고, 합성 점수는</text>
+<text x="20" y="179" font-size="14" fill="#1f2328">모델 순위 비교에만 쓴다.</text>
+<rect x="20" y="236" width="224" height="1" rx="0.5" fill="#d1d9e0"/>
+<text x="20" y="260" font-size="12.5" fill="#59636e">처음 꺼낸 쪽: 반출 확인은 Claude,</text>
+<text x="20" y="278" font-size="12.5" fill="#59636e">데이터를 직접 만들자는 제안은 본인</text>
+</svg>

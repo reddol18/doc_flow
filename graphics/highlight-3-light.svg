@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="298" viewBox="0 0 264 298" font-family="-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="263" height="297" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="20" y="34" font-size="12.5" font-weight="600" fill="#2f5d8a">바로잡음 · 2026-11-03</text>
+<text x="20" y="62" font-size="17" font-weight="600" fill="#1f2328">개발 과정도 평가하는</text>
+<text x="20" y="86" font-size="17" font-weight="600" fill="#1f2328">절차를 세움</text>
+<text x="20" y="116" font-size="14" fill="#1f2328">평가할 대상은 LLM 응답이 아니라</text>
+<text x="20" y="137" font-size="14" fill="#1f2328">구현부터 배포까지의 개발</text>
+<text x="20" y="158" font-size="14" fill="#1f2328">과정이라고 바로잡았다. 세부</text>
+<text x="20" y="179" font-size="14" fill="#1f2328">절차는 Claude가 설계했고, 목표</text>
+<text x="20" y="200" font-size="14" fill="#1f2328">대조 리뷰가 실제 PR에서 빠진</text>
+<text x="20" y="221" font-size="14" fill="#1f2328">시험을 찾아냈다.</text>
+<rect x="20" y="236" width="224" height="1" rx="0.5" fill="#d1d9e0"/>
+<text x="20" y="260" font-size="12.5" fill="#59636e">처음 꺼낸 쪽: 본인</text>
+</svg>
