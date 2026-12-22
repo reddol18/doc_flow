@@ -1,0 +1,270 @@
+{
+ "tool": "moni-proof",
+ "format": 1,
+ "about": "digest = SHA-256(salt bytes + UTF-8 text of the evidence). Salts and texts are private. Self-published, not a third-party certification.",
+ "evidence": [
+  {
+   "id": "issue #13",
+   "kind": "issue",
+   "date": "2026-11-02",
+   "digest": "8167203eab962d1523e2b22418241eac80263f36dfd6db4d8aeb249b3430a01f"
+  },
+  {
+   "id": "issue #20",
+   "kind": "issue",
+   "date": "2026-11-03",
+   "digest": "08353c5ae6f464328d32a5bdcc25644f80a8922b3e1c0474c2c0701c7dfb3d36"
+  },
+  {
+   "id": "issue #21",
+   "kind": "issue",
+   "date": "2026-11-03",
+   "digest": "3600489d74f34c7f30e38214eb9c0df414dc20650b766132d71be0c2f177d4dd"
+  },
+  {
+   "id": "issue #22",
+   "kind": "issue",
+   "date": "2026-11-03",
+   "digest": "84be0f93cf588887b95310b7d2b2ae902b63ac9dad59c12c4f6c4353572e5ad6"
+  },
+  {
+   "id": "issue #24",
+   "kind": "issue",
+   "date": "2026-11-03",
+   "digest": "4c8def7349db824898b0c5fde65c12c74416d58e09b7cd59fd40c50c505ca890"
+  },
+  {
+   "id": "issue #25",
+   "kind": "issue",
+   "date": "2026-11-03",
+   "digest": "73d3eda8f02d17f2628c38a30e7495f87b4117e738559ab04c6e302e115cb9c7"
+  },
+  {
+   "id": "p-49663d8e72",
+   "kind": "typed",
+   "date": "2026-11-03",
+   "digest": "4c0dd055b5ea137758f3fa273b9533815631bfce6cc18040a1ffb1b24510dbbe"
+  },
+  {
+   "id": "p-a54550248f",
+   "kind": "typed",
+   "date": "2026-11-03",
+   "digest": "6495e658505d3a0fbf85df0397cfc5016f5405a3bf23520cb63ffc9460ecfc1f"
+  },
+  {
+   "id": "p-bf51a18a9f",
+   "kind": "typed",
+   "date": "2026-11-03",
+   "digest": "a51c92ea941bf8ff9b6a55c335ebceb0c7db1c01ca0d1fd22af2a3d57535aa75"
+  },
+  {
+   "id": "p-cb04bdf115",
+   "kind": "typed",
+   "date": "2026-11-03",
+   "digest": "f0595243b4aee485d32999b76eb5204d79ada705d9a84fd1fc690ef10cdf6c76"
+  },
+  {
+   "id": "p-cf22d85f37",
+   "kind": "typed",
+   "date": "2026-11-03",
+   "digest": "cf18e5b3da66146c4f4c15d9546eca72f99715bbbde30a7432baaebcc660b49d"
+  },
+  {
+   "id": "p-e126a76894",
+   "kind": "typed",
+   "date": "2026-11-03",
+   "digest": "7bd1a91a74f8e531017be479893321af3e1137736eb8244b352b9dab1c193c9b"
+  },
+  {
+   "id": "issue #35",
+   "kind": "issue",
+   "date": "2026-11-04",
+   "digest": "b9d047b85c8bef0d71c8282c47f820b0a73465dc75e12870bac2dc0b6c51d581"
+  },
+  {
+   "id": "issue #37",
+   "kind": "issue",
+   "date": "2026-11-04",
+   "digest": "6452435605581c08d3264c772aeb95df04bf7f9c5e7929843ccd14c406fdaf6f"
+  },
+  {
+   "id": "issue #55",
+   "kind": "issue",
+   "date": "2026-11-04",
+   "digest": "7dfcf83b813f38ff611340f78514028c35ad297962fd9a6800c753589cefd616"
+  },
+  {
+   "id": "p-69986093a3",
+   "kind": "typed",
+   "date": "2026-11-04",
+   "digest": "936832a214c66b572e2f0f9da1f1f93941d78801be85a00afdb4e579b1f3bf6c"
+  },
+  {
+   "id": "p-6ee8858bd6",
+   "kind": "typed",
+   "date": "2026-11-04",
+   "digest": "d7edefe89a99aa1a41bd35cfe9fb823eda61aafed387cc3cf15f6b1adcac778e"
+  },
+  {
+   "id": "issue #61",
+   "kind": "issue",
+   "date": "2026-11-05",
+   "digest": "4ed557eb86c18eb353b4d3e1d15df48bf93d5a08976c9f4bf0a86f9cf254edc7"
+  },
+  {
+   "id": "p-85921df9dd",
+   "kind": "typed",
+   "date": "2026-11-06",
+   "digest": "bfcf818ef8666d91f428ec45c8d3e5186b7d9417acd88496ad303c1ab0da7789"
+  },
+  {
+   "id": "p-fc85810053",
+   "kind": "typed",
+   "date": "2026-11-06",
+   "digest": "11cc697857df4b516228501914d71f6cad3272a213109e6b57372f373e40de82"
+  },
+  {
+   "id": "issue #80",
+   "kind": "issue",
+   "date": "2026-11-07",
+   "digest": "41690ce951b8beca810f9f2af12388c062275eaf1f67b6fe4213814dd614fafe"
+  },
+  {
+   "id": "p-8696a80a7a",
+   "kind": "typed",
+   "date": "2026-11-07",
+   "digest": "6e7944bbc5170ee7169eae86c3f5dbaa85f8de0472b4ae056b504635f216f385"
+  },
+  {
+   "id": "p-ce09ff06ef",
+   "kind": "typed",
+   "date": "2026-11-07",
+   "digest": "50cfa910745f1efcb966bdc90de14c213c0c22e07215b4ac78e15e4979201b21"
+  },
+  {
+   "id": "pr #75",
+   "kind": "pr",
+   "date": "2026-11-07",
+   "digest": "01b9795de6a1ec49c3e35aec68ecca503dc2ccfe79cec7bcb736545442d0c68b"
+  },
+  {
+   "id": "issue #119",
+   "kind": "issue",
+   "date": "2026-11-10",
+   "digest": "7f10f7c3b8d52d33397aac458d88564e9605d6e1c4d23494a959924b907b22c7"
+  },
+  {
+   "id": "issue #139",
+   "kind": "issue",
+   "date": "2026-11-18",
+   "digest": "5987baf38bb51bb61de3c2517f72bafea199bf2604ab198ac8948208533ea985"
+  },
+  {
+   "id": "p-111cafaec6",
+   "kind": "typed",
+   "date": "2026-11-18",
+   "digest": "e8debfc944b0607b9c4f91f9729afeb16e9f00dc59afd047be6b8ce040c3b5c2"
+  },
+  {
+   "id": "p-1ea3ed014f",
+   "kind": "queued",
+   "date": "2026-11-18",
+   "digest": "01fd6fafe3d3f52e40c1be029fe55115fe28e8cab6f5456c73c2da1800bd3c5e"
+  },
+  {
+   "id": "p-e6b447676b",
+   "kind": "typed",
+   "date": "2026-11-22",
+   "digest": "587bf9c2e48a25891758f63a50db82e01674432768262f655b30dbd903f079e6"
+  },
+  {
+   "id": "p-0278b13209",
+   "kind": "typed",
+   "date": "2026-11-23",
+   "digest": "2b23780c10315a1623c012e844937c88acd1040cce7fbd98d058f2f283600655"
+  },
+  {
+   "id": "p-3e755916ce",
+   "kind": "typed",
+   "date": "2026-11-23",
+   "digest": "d7b1ae03baac9ce9aaadda0a2de60fbf12887a3b353690bc892dab574b8cfc22"
+  },
+  {
+   "id": "p-56a0e54d07",
+   "kind": "typed",
+   "date": "2026-11-23",
+   "digest": "8eae7058a3c7597e7da43f9d6abd413d307b2186679dc28809b9beb6f8bf4e1b"
+  },
+  {
+   "id": "p-ed6c844b4f",
+   "kind": "typed",
+   "date": "2026-11-23",
+   "digest": "b024fd48ca232bb43cf40667f9780c3297f16aa1718a8613fdc480efb53fa0c8"
+  },
+  {
+   "id": "issue #157",
+   "kind": "issue",
+   "date": "2026-11-24",
+   "digest": "13a201a15afc3b8ae771c009934218107b29b20a253c92d887d432dc5be1ac2b"
+  },
+  {
+   "id": "p-8f86ef6d9b",
+   "kind": "typed",
+   "date": "2026-11-24",
+   "digest": "9621b41450b2a6b05e0a7591839919ce0b297847a8bae906deafca72129ccc0e"
+  },
+  {
+   "id": "p-e65ddcca44",
+   "kind": "typed",
+   "date": "2026-11-24",
+   "digest": "8a0c0a1270ca7f7756bb57fd35b5a9c1802d877d9f6ed9270d40a74914ecb6f1"
+  },
+  {
+   "id": "p-325656e70c",
+   "kind": "typed",
+   "date": "2026-11-27",
+   "digest": "7f8b0982a8c04156a097061929e47a0b6abefd736fe16fe120bac110cfc6ef8c"
+  },
+  {
+   "id": "p-d309499dc3",
+   "kind": "typed",
+   "date": "2026-11-27",
+   "digest": "2f0e5576a7f3225e0d7785c1b9c9a294d8617df2756cea9fe22b6493a68c6a22"
+  },
+  {
+   "id": "p-d7a9256d9b",
+   "kind": "typed",
+   "date": "2026-11-27",
+   "digest": "f159087e917c288a697d946c9297c85b4974d58f4e165b008807fa239fd414dd"
+  },
+  {
+   "id": "d-d19cd67eaf",
+   "kind": "dialog",
+   "date": "2026-12-03",
+   "digest": "8a8b5996bd90a0e55d9bd0063b564cd1c886bf7265267cb47a64025a2e95873e"
+  },
+  {
+   "id": "d-e61b124f26",
+   "kind": "dialog",
+   "date": "2026-12-04",
+   "digest": "30076760af75961aee6847d8940eb15dc08ed3c9c799b4ecf39753d3c3e18aa1"
+  },
+  {
+   "id": "p-6e993a1fb3",
+   "kind": "typed",
+   "date": "2026-12-04",
+   "digest": "6bdb9505dc8adb4ede254a25e65cb3096de71c71d5990ee7134e0de9137c5c59"
+  }
+ ],
+ "files": {
+  "README.md": "4f0016654c5bef812e1943f86a471c54613e6dbd678108277f0cc2522b14c58c",
+  "cards/01.md": "fffd0eb6f881afa5a3d9ac5e232b6141aea0b36d7a1c1b3a1bb9a834bfe0efa3",
+  "cards/02.md": "339d29eb74f1dcb9ba34df392c9fa0fbf0f9e1bebaab86fdca2ba7d082b3f5c1",
+  "cards/03.md": "abcc1543de45bfe50b51bb1df24cc10581794dc96d2069c4454ca46e65354873",
+  "cards/04.md": "6bb82c84a86903e90a8730916c27308f68e407609080e851eb224a4e00b55871",
+  "cards/05.md": "23f9109664cc262c6165c7a78d9cd8c3ff4549aaedc4f383d8ea0cc8858a27bf",
+  "cards/06.md": "e17e087672d18861437f4df48a0ad86273780a5498d4fe624567883f5dd6ef3e",
+  "cards/07.md": "f9654edcc4b3cefea7d0667c1eeeb3afc8945f6368d5f5148246ab8102ea4636",
+  "cards/08.md": "481716f3f8a0c8204681c1690f80af9f4be907c18ad699de02f5c15e69ae9298"
+ }
+}
