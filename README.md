@@ -13,7 +13,7 @@
 
 ## 대표 기여
 
-<p><a href="cards/06.md"><picture><source media="(prefers-color-scheme: dark)" srcset="graphics/highlight-1-dark.svg"><img src="graphics/highlight-1-light.svg" alt="배포 전 디스크 여유 확인을 의무로 정함. Claude의 실수로 디스크가 차 운영이 멈추자 배포 전 여유 확인을 의무로 정했다. 확인에 빈틈이 있어 한 번 더 내려갔고, 기준을 더한 뒤에는 배포를 실제로 막았다. (조건·원칙 제시 · 2026-11-07. 처음 꺼낸 쪽: 원인 보고는 Claude, 의무 규칙은 본인)" width="264"></picture></a>
+<p><a href="cards/07.md"><picture><source media="(prefers-color-scheme: dark)" srcset="graphics/highlight-1-dark.svg"><img src="graphics/highlight-1-light.svg" alt="배포 전 디스크 여유 확인을 의무로 정함. Claude의 실수로 디스크가 차 운영이 멈추자 배포 전 여유 확인을 의무로 정했다. 확인에 빈틈이 있어 한 번 더 내려갔고, 기준을 더한 뒤에는 배포를 실제로 막았다. (조건·원칙 제시 · 2026-11-07. 처음 꺼낸 쪽: 원인 보고는 Claude, 의무 규칙은 본인)" width="264"></picture></a>
 <a href="cards/02.md"><picture><source media="(prefers-color-scheme: dark)" srcset="graphics/highlight-2-dark.svg"><img src="graphics/highlight-2-light.svg" alt="외부 모델 시험에 쓸 문서를 직접 만들기로 함. 외부 GPU 시험에 쓸 문서를 직접 만들자고 제안했다. 생성기는 Claude가 만들었고, 합성 점수는 모델 순위 비교에만 쓴다. (제안 · 2026-11-18. 처음 꺼낸 쪽: 반출 확인은 Claude, 데이터를 직접 만들자는 제안은 본인)" width="264"></picture></a>
 <a href="cards/01.md"><picture><source media="(prefers-color-scheme: dark)" srcset="graphics/highlight-3-dark.svg"><img src="graphics/highlight-3-light.svg" alt="개발 과정도 평가하는 절차를 세움. 평가할 대상은 LLM 응답이 아니라 구현부터 배포까지의 개발 과정이라고 바로잡았다. 세부 절차는 Claude가 설계했고, 목표 대조 리뷰가 실제 PR에서 빠진 시험을 찾아냈다. (바로잡음 · 2026-11-03. 처음 꺼낸 쪽: 본인)" width="264"></picture></a></p>
 
@@ -132,18 +132,19 @@ flowchart TB
 | [개발 과정도 평가하는 절차를 세움](cards/01.md)<br><sub>개발 절차 · 2026-11-03 ~ 2026-11-04</sub> | 바로잡음 | 본인 |
 | [외부 모델 시험에 쓸 문서를 직접 만들기로 함](cards/02.md)<br><sub>데이터 · 2026-11-18 ~ 2026-11-27</sub> | 제안 | 반출 확인은 Claude, 데이터를 직접 만들자는 제안은 본인 |
 | [LLM 심판을 사람 채점으로 검증](cards/03.md)<br><sub>평가 · 2026-11-23 ~ 2026-12-03</sub> | 직접 한 작업 | Claude가 먼저 꺼냄 |
-| [손 입력과 비교해 효과를 직접 측정](cards/04.md)<br><sub>측정 · 2026-11-27</sub> | 직접 한 작업 | Claude가 먼저 꺼냄 |
-| [검색은 먼저 재고 나서 고치기](cards/05.md)<br><sub>품질 · 2026-11-04 ~ 2026-11-26</sub> | 직접 한 작업 | 불분명 |
-| [배포 전 디스크 여유 확인을 의무로 정함](cards/06.md)<br><sub>운영 · 2026-11-07</sub> | 조건·원칙 제시 | 원인 보고는 Claude, 의무 규칙은 본인 |
-| [리뷰를 어디서 끊을지 규칙으로 정함](cards/07.md)<br><sub>개발 절차 · 2026-11-22 ~ 2026-11-27</sub> | 조건·원칙 제시 | 본인 |
-| [써 보고 찾은 검토 화면의 빈틈](cards/08.md)<br><sub>사용성 · 2026-11-04 ~ 2026-11-10</sub> | 직접 한 작업 | 본인 |
+| [상용 심판을 무료 한도 안에서 시험](cards/04.md)<br><sub>평가 · 2026-12-24</sub> | 제안 | 비교 계획과 비용 계산은 Claude, Gemini 무료 한도 제안은 본인 |
+| [손 입력과 비교해 효과를 직접 측정](cards/05.md)<br><sub>측정 · 2026-11-27</sub> | 직접 한 작업 | Claude가 먼저 꺼냄 |
+| [검색은 먼저 재고 나서 고치기](cards/06.md)<br><sub>품질 · 2026-11-04 ~ 2026-11-26</sub> | 직접 한 작업 | 불분명 |
+| [배포 전 디스크 여유 확인을 의무로 정함](cards/07.md)<br><sub>운영 · 2026-11-07</sub> | 조건·원칙 제시 | 원인 보고는 Claude, 의무 규칙은 본인 |
+| [리뷰를 어디서 끊을지 규칙으로 정함](cards/08.md)<br><sub>개발 절차 · 2026-11-22 ~ 2026-11-27</sub> | 조건·원칙 제시 | 본인 |
+| [써 보고 찾은 검토 화면의 빈틈](cards/09.md)<br><sub>사용성 · 2026-11-04 ~ 2026-11-10</sub> | 직접 한 작업 | 본인 |
 
 ## 한눈에 보기
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-1-dark.svg"><img src="graphics/fact-1-light.svg" alt="기간: 2026-10-29 ~ 2026-12-21" width="156"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-2-dark.svg"><img src="graphics/fact-2-light.svg" alt="이슈: 135" width="156"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-3-dark.svg"><img src="graphics/fact-3-light.svg" alt="병합된 PR: 125" width="156"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-4-dark.svg"><img src="graphics/fact-4-light.svg" alt="입력한 프롬프트: 702" width="156"></picture>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-1-dark.svg"><img src="graphics/fact-1-light.svg" alt="기간: 2026-10-29 ~ 2026-12-28" width="156"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-2-dark.svg"><img src="graphics/fact-2-light.svg" alt="이슈: 138" width="156"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-3-dark.svg"><img src="graphics/fact-3-light.svg" alt="병합된 PR: 127" width="156"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-4-dark.svg"><img src="graphics/fact-4-light.svg" alt="입력한 프롬프트: 743" width="156"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="graphics/fact-5-dark.svg"><img src="graphics/fact-5-light.svg" alt="선택 창 답변: 178" width="156"></picture></p>
 
 <details>
@@ -151,11 +152,11 @@ flowchart TB
 
 | | |
 |---|---|
-| 기간 | 2026-10-29 ~ 2026-12-21 |
-| 이슈 | 135 (닫힘 93) |
-| 병합된 PR | 125 |
+| 기간 | 2026-10-29 ~ 2026-12-28 |
+| 이슈 | 138 (닫힘 96) |
+| 병합된 PR | 127 |
 | 언어 | Python 83%, PowerShell 6%, TypeScript 5%, Shell 5%, JavaScript 1% |
-| 분석한 기록 | Claude Code 세션 2개, 직접 입력한 프롬프트 702개, 선택 창 답변 178개 |
+| 분석한 기록 | Claude Code 세션 3개, 직접 입력한 프롬프트 743개, 선택 창 답변 178개 |
 
 </details>
 

@@ -254,6 +254,12 @@
    "digest": "8a8b5996bd90a0e55d9bd0063b564cd1c886bf7265267cb47a64025a2e95873e"
   },
   {
+   "id": "issue #194",
+   "kind": "issue",
+   "date": "2026-12-03",
+   "digest": "5c5c982650d4203810c09ac787a374e0f23ccca056a64cd32537df1f32c25ca4"
+  },
+  {
    "id": "d-e61b124f26",
    "kind": "dialog",
    "date": "2026-12-04",
@@ -264,18 +270,31 @@
    "kind": "typed",
    "date": "2026-12-04",
    "digest": "6bdb9505dc8adb4ede254a25e65cb3096de71c71d5990ee7134e0de9137c5c59"
+  },
+  {
+   "id": "p-3fe12c1f32",
+   "kind": "typed",
+   "date": "2026-12-24",
+   "digest": "a37262bc9e691b2d2bcae4f9570e4287ad12b3b4129f5385e195b5f31086b623"
+  },
+  {
+   "id": "pr #262",
+   "kind": "pr",
+   "date": "2026-12-24",
+   "digest": "7a7d3bd4fd2c67a1546e612fbde26f64335fefc97b8a2492459e8b54ec537fcd"
   }
  ],
  "files": {
-  "README.md": "79880999991004e239c13b5b256a9b32d43670bc913ff1eeb80fbbd1bf85b144",
+  "README.md": "5761bd11458012f75d289499eeac03b60423767bf983b5d9ad00200f46e236c5",
   "cards/01.md": "fffd0eb6f881afa5a3d9ac5e232b6141aea0b36d7a1c1b3a1bb9a834bfe0efa3",
   "cards/02.md": "339d29eb74f1dcb9ba34df392c9fa0fbf0f9e1bebaab86fdca2ba7d082b3f5c1",
   "cards/03.md": "abcc1543de45bfe50b51bb1df24cc10581794dc96d2069c4454ca46e65354873",
-  "cards/04.md": "6bb82c84a86903e90a8730916c27308f68e407609080e851eb224a4e00b55871",
-  "cards/05.md": "23f9109664cc262c6165c7a78d9cd8c3ff4549aaedc4f383d8ea0cc8858a27bf",
-  "cards/06.md": "e17e087672d18861437f4df48a0ad86273780a5498d4fe624567883f5dd6ef3e",
-  "cards/07.md": "f9654edcc4b3cefea7d0667c1eeeb3afc8945f6368d5f5148246ab8102ea4636",
-  "cards/08.md": "481716f3f8a0c8204681c1690f80af9f4be907c18ad699de02f5c15e69ae9298",
+  "cards/04.md": "3a66bec433837f144f5e156ecae1e0b0d9c57aa677d255f22d944a348f92e48e",
+  "cards/05.md": "6bb82c84a86903e90a8730916c27308f68e407609080e851eb224a4e00b55871",
+  "cards/06.md": "23f9109664cc262c6165c7a78d9cd8c3ff4549aaedc4f383d8ea0cc8858a27bf",
+  "cards/07.md": "e17e087672d18861437f4df48a0ad86273780a5498d4fe624567883f5dd6ef3e",
+  "cards/08.md": "f9654edcc4b3cefea7d0667c1eeeb3afc8945f6368d5f5148246ab8102ea4636",
+  "cards/09.md": "481716f3f8a0c8204681c1690f80af9f4be907c18ad699de02f5c15e69ae9298",
   "docs/audit-log.md": "9648f77da080965356d043f0c5b103562fd59e889b7e61707b456de258d813b0",
   "docs/delivery.md": "49b442a88b3b3f4762d0d96e73657e70a04df8170b5443791f159c5e2a6ef1d8",
   "docs/document-kinds.md": "a120aa52a3e4672ed0a6eb71d0a15d3f5a00544f66511f817eb52cfafc074b0e",
@@ -284,14 +303,14 @@
   "docs/llm-input-boundary.md": "0f1f12f4b6a891d2345635d84b33a0cee920c8841581a2131e15efb2d8e3b9ee",
   "docs/load-simulation.md": "463842ec74e5c8938ec7bfb1e3d19fdbefe86237ed89f24fd19113856c05f5ca",
   "docs/review-steps.md": "ddc68e8feb46dd809e20e2b7e00606cce2780282c972146f604ad654b1f8f952",
-  "graphics/fact-1-dark.svg": "5c892fdc4f9446cccf3be8bc83cc7091936a89cb97eaae78c1c5a75372c0160d",
-  "graphics/fact-1-light.svg": "1c808b4680f552faff0c7a66464b202313ec0be3fb4b60d5c2d48065161a3142",
-  "graphics/fact-2-dark.svg": "8428089de9f564637ff1723d749e5fb2d7015e591494e399ebe932f13a57d3d5",
-  "graphics/fact-2-light.svg": "16acf6b6dca03ad229e38691a574deaf49a7d36de51bea6e07034d67f09c77ff",
-  "graphics/fact-3-dark.svg": "f4824a9aac7b9ed2e3c47025875950fab0554afa2dace5d6938ed445cab8049e",
-  "graphics/fact-3-light.svg": "900c410940636de9278064ee361327fb851203c4fb8da7622651978ae32e72a1",
-  "graphics/fact-4-dark.svg": "8dfe6ebb8a4be86d9bc4ac7057075720f18f6b97c8696dcc982818c114f439e5",
-  "graphics/fact-4-light.svg": "3e4fdb637a259cc1a36e3fb42cd1763e29d542e07f8181b95a5cb6f211cd7c20",
+  "graphics/fact-1-dark.svg": "60f59b1a6feab5a0db7e398576c7d2fdc5add978e86bc34386b569be1b5f1caa",
+  "graphics/fact-1-light.svg": "f77c6a7fe84a1c42cc909213a1157241d19f68f7ff33fcc3db3aa4c8114e8fbb",
+  "graphics/fact-2-dark.svg": "ab33204431ee2c3c9ab38b2cd8a8927e5edd0e8e4cd32740ade0916c10b587c4",
+  "graphics/fact-2-light.svg": "a40fad22c434a12302110495f3908522789992bb9b5fc281ce9b6cf04fd85e12",
+  "graphics/fact-3-dark.svg": "259a3ac38f9481eeac7e93d9fc834dc33a65568b5e0b79e9809c746ee7cdfaec",
+  "graphics/fact-3-light.svg": "e19d64cc1e5a101d4a35bb53ee48553d5cab600c8aed524e1e7ef1310e0b2bf5",
+  "graphics/fact-4-dark.svg": "09a3d495a712bf32823ec00cc696219ceba7a435def720d0c2ae77e5d7c303c5",
+  "graphics/fact-4-light.svg": "b1d9d74b7b40a0a384e29b133bb271878273c5e87b805e291a8e905c73a23372",
   "graphics/fact-5-dark.svg": "6535590e54068fa3433cd2d7398384caf982c4c58f40a389803ad366b85fabda",
   "graphics/fact-5-light.svg": "7f83ecf8a209779daeec8606c083b8d291b98ecb429efaf997886ba5c7f4b0bb",
   "graphics/header-dark.svg": "fe2704899547f36a3b40f1e3ce719ec566a915e1bc728151c3f65fa8e7212d7d",
